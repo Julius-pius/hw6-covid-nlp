@@ -1,0 +1,56 @@
+# --- raw + cached data (large, downloadable from THUNLP) ---
+data/raw/
+data/processed/
+data/external/
+!data/README.md
+
+# --- model checkpoints (reproducible from configs + seed) ---
+outputs/models/
+!outputs/models/README.md
+*.ckpt
+*.pt
+*.bin
+*.safetensors
+
+# --- legacy archive bundles (not source) ---
+HW6.tar.gz
+hw6_outputs.tar.gz
+*.tar.gz
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+.env
+
+# --- LaTeX build artifacts (keep .tex and .pdf only) ---
+report/*.aux
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.toc
+report/*.bbl
+report/*.blg
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Claude Code project-local state ---
+.claude/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- old report draft, superseded by .tex ---
+report/report.md
